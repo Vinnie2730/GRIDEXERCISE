@@ -1,0 +1,70 @@
+body{
+  margin:50px
+}
+.main{
+  display:grid;
+  grid-template-columns:repeat(12, 100px);
+  grid-template-rows:repeat(15, 100px);
+  grid-column-gap: 10px;
+  grid-row-gap: 10px;
+}
+.box{
+  color:white;
+  font-size:48pt;
+  text-align:center;
+}
+.red{
+  background-color: red;
+}
+.r1{
+  grid-column-end: span 2;
+  grid-row: 1 /  span 2;
+  line-height: 200px;
+}
+.r2{
+    grid-column-end: span 3;
+  grid-row: 3 /  span 2;
+  line-height: 200px;
+}
+.ORANGE{
+  background-color:orange;
+}
+.r3{
+   grid-row: 5 /  span 2;
+  line-height: 200px;
+  }
+.YELLOW{
+  background-color:yellow;
+}
+.c2{
+  grid-column-end: span 2;
+}
+.c3{
+  grid-column-end:span 3
+}
+.r4{
+  grid-column-end: span 4;
+ grid-row: 7 /  span 4;
+  line-height: 400px;  
+}
+.green{
+  background-color:green;
+}
+.blue{
+  background-color:blue;
+}
+.r5{
+  grid-column-end: span 6;
+ grid-row: 11 /  span 4;
+  line-height: 400px;
+}
+.r6{
+  grid-column-end: span 12;
+ grid-row: 15 /  span 1;
+  line-height: 100px;
+}
+.purple{
+  background-color:purple;
+}
+
+
